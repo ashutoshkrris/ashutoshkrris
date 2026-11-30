@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>If you are feeling down, try holding a pencil between your top lip and your nose for five minutes.</i></p>
+<p align="center"><br><i>Do a bit more for your friends.</i></p>
 <!-- ADVICE:END -->
 
 ---
