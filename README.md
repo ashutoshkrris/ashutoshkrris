@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>Remedy tickly coughs with a drink of honey, lemon and water as hot as you can take.</i></p>
+<p align="center"><br><i>If you need cheering up, try searching online for photos of kittens.</i></p>
 <!-- ADVICE:END -->
 
 ---
