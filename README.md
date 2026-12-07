@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>Don't assume anything is possible or impossible until you've asked the people who will be doing the work.</i></p>
+<p align="center"><br><i>The best sex is fun.</i></p>
 <!-- ADVICE:END -->
 
 ---
