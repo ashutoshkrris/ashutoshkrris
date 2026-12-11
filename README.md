@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>The sun always shines above the clouds.</i></p>
+<p align="center"><br><i>The more ideas that you give away, the more ideas that will come to you.</i></p>
 <!-- ADVICE:END -->
 
 ---
