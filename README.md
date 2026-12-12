@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>The more ideas that you give away, the more ideas that will come to you.</i></p>
+<p align="center"><br><i>Don't eat non-snow-coloured snow.</i></p>
 <!-- ADVICE:END -->
 
 ---
