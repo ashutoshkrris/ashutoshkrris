@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>Don't eat non-snow-coloured snow.</i></p>
+<p align="center"><br><i>Don't ever name files or folders using the word "Final".</i></p>
 <!-- ADVICE:END -->
 
 ---
