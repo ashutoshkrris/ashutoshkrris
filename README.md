@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>Be brave. Even if you're not, pretend to be. No one can tell the difference.</i></p>
+<p align="center"><br><i>Winter is coming.</i></p>
 <!-- ADVICE:END -->
 
 ---
