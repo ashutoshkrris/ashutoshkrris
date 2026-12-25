@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>Lemon and salt works wonders on tarnished brass.</i></p>
+<p align="center"><br><i>Sometimes, you just need to say sorry. Even if it's not your fault.</i></p>
 <!-- ADVICE:END -->
 
 ---
