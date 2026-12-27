@@ -82,7 +82,7 @@ I am a Software Engineer passionate about backend architecture, full-stack web d
 ## 💡 Random Advice
 
 <!-- ADVICE:START -->
-<p align="center"><br><i>Alway do anything for love, but don't do that.</i></p>
+<p align="center"><br><i>When you're looking up at birds flying overhead, keep your mouth closed.</i></p>
 <!-- ADVICE:END -->
 
 ---
